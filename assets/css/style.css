@@ -2,8 +2,9 @@
    DEA   her printed portfolio book: a melon-soda cover, then numbered chapters on cream and green paper
    PICTURE jelly cubes and a cherry on fizzing green; real (masked) product screens as evidence
    COLOUR cream ground, deep green ink, brand green bands, lime highlight, cherry red accent
-   TYPE   cover: Basteleur Bold (Fontsource, jsDelivr); pages: Fraunces 700 + DM Sans Medium (Google Fonts), as in Figma
+   TYPE   cover: Basteleur Bold (self-hosted, assets/fonts); pages: Fraunces 700 + DM Sans Medium (Google Fonts), as in Figma
    LAYOUT laptop: chapter title row, then two-column evidence; phone: single column, picture after title */
+@font-face{font-family:Basteleur;src:url("../fonts/Basteleur-Bold.otf") format("opentype");font-weight:400;font-style:normal;font-display:block}
 :root{color-scheme:light dark;
 --bg:light-dark(#fdf3dc,#0b1d13);--ink:light-dark(#0e3b22,#f5ecd3);--soft:light-dark(#3f5f4a,#b9c9b6);
 --card:light-dark(#ffffff,#13301f);--line:light-dark(#e6dcc2,#24452f);
